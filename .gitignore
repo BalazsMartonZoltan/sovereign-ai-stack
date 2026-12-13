@@ -1,0 +1,56 @@
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+secrets/
+*.pem
+*.key
+*.p12
+*.pfx
+
+# AI model files
+models/
+*.gguf
+*.safetensors
+*.onnx
+*.ckpt
+*.pt
+*.pth
+
+# Runtime and persistent data
+data/
+storage/
+logs/
+*.log
+backups/
+
+# Private knowledge base documents
+knowledge/private/
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Java
+target/
+*.class
+
+# Node.js
+node_modules/
+
+# IDE configuration
+.idea/
+.vscode/
+*.iml
+
+# Claude Code local configuration
+.claude/settings.local.json
+.mcp.json
+
+# Operating system files
+.DS_Store
+Thumbs.db
